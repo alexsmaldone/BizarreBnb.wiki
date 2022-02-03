@@ -1,5 +1,5 @@
 # Welcome to BizarreBnB!
-BizarreBnB is a full stack clone of Airbnb, but ONLY for homes that qualify as barely fit for human habitation.
+BizarreBnB is a full stack clone of Airbnb, but ONLY for the quirkiest and most bizarre places you've ever seen.
 
 
 ## [Feature List](https://github.com/alexsmaldone/DisrepairBnB/wiki/MVP-Feature-List)
