@@ -1,5 +1,5 @@
 # Welcome to DisrepairBnB!
-DisrepairBnB is a full stack clone of Airbnb, but only for listings that qualify as barely fit for human habitation.
+DisrepairBnB is a full stack clone of Airbnb, but ONLY for homes that qualify as barely fit for human habitation.
 
 
 ## [Feature List]()
